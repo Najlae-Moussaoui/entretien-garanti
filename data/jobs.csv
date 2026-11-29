@@ -1,1 +1,17 @@
-job_id,title,company,description,skills,location
+source,job_id,title,company,location,contract_type,description,skills,url
+rekrute_demo,R001,Développeur Python Backend,TechAtlas,Casablanca,CDI,"Développement d'API REST avec FastAPI et PostgreSQL, tests automatisés, déploiement Docker.","Python, FastAPI, PostgreSQL, Docker, Git",https://exemple.test/offres/r001
+rekrute_demo,R002,Data Analyst Junior,DataSahara,Rabat,CDI,"Analyse de données, création de tableaux de bord et reporting pour les équipes métier.","SQL, Python, Power BI, Excel, Statistiques",https://exemple.test/offres/r002
+rekrute_demo,R003,Ingénieur Machine Learning,AtlasAI,Casablanca,CDI,"Conception de modèles NLP et de systèmes de recommandation, mise en production.","Python, Machine Learning, NLP, scikit-learn, PyTorch",https://exemple.test/offres/r003
+rekrute_demo,R004,Développeur Full Stack React/Node,WebMaroc,Marrakech,CDI,"Développement d'applications web avec React et Node.js, intégration d'API.","React, Node.js, JavaScript, MongoDB, Git",https://exemple.test/offres/r004
+rekrute_demo,R005,Administrateur Systèmes et Réseaux,NetPro,Tanger,CDI,"Supervision de l'infrastructure, sécurité réseau, sauvegardes.","Linux, Réseaux, Sécurité, Docker, Bash",https://exemple.test/offres/r005
+rekrute_demo,R006,Stagiaire Développeur Web (PFE),StartLab,Rabat,Stage,Participation au développement d'une plateforme SaaS sous la supervision d'un tech lead.,"HTML, CSS, JavaScript, Python, Git",https://exemple.test/offres/r006
+rekrute_demo,R007,Chef de projet digital,DigitalWave,Casablanca,CDI,"Pilotage de projets web et mobiles, coordination d'équipes, suivi des délais.","Gestion de projet, Agile, Scrum, Communication, Jira",https://exemple.test/offres/r007
+rekrute_demo,R008,Ingénieur DevOps,CloudNord,Casablanca,CDI,"Mise en place de pipelines CI/CD, automatisation, supervision cloud.","Docker, Kubernetes, CI/CD, Linux, AWS",https://exemple.test/offres/r008
+emploima_demo,E001,Développeur Java Spring,BankTech Maroc,Casablanca,CDI,Développement de microservices Java Spring Boot pour le secteur bancaire.,"Java, Spring Boot, SQL, Microservices, Git",https://exemple.test/offres/e001
+emploima_demo,E002,Développeur Mobile Flutter,AppFactory,Fès,CDD,Création d'applications mobiles multiplateformes Flutter.,"Flutter, Dart, API REST, Firebase, Git",https://exemple.test/offres/e002
+emploima_demo,E003,Data Engineer,DataSahara,Rabat,CDI,Construction de pipelines de données ETL et gestion d'un entrepôt de données.,"Python, SQL, Airflow, PostgreSQL, ETL",https://exemple.test/offres/e003
+emploima_demo,E004,Analyste cybersécurité,SecuMaroc,Rabat,CDI,"Audit de sécurité, veille sur les vulnérabilités, réponse aux incidents.","Sécurité, Pentest, Linux, Réseaux, SIEM",https://exemple.test/offres/e004
+emploima_demo,E005,UX/UI Designer,CreaPixel,Marrakech,CDI,"Conception de maquettes et prototypes, tests utilisateurs.","Figma, UX, UI, Prototypage, Design system",https://exemple.test/offres/e005
+emploima_demo,E006,Développeur PHP Laravel,WebAgency,Tanger,CDI,Maintenance et évolution d'applications Laravel pour des clients e-commerce.,"PHP, Laravel, MySQL, JavaScript, Git",https://exemple.test/offres/e006
+emploima_demo,E007,Stagiaire Data Science,AtlasAI,Casablanca,Stage,Appui à l'équipe data science : préparation des données et premiers modèles.,"Python, Pandas, Machine Learning, SQL, Jupyter",https://exemple.test/offres/e007
+emploima_demo,E008,Ingénieur Test / QA,QualiSoft,Casablanca,CDI,"Rédaction de plans de test, automatisation avec Selenium et Pytest.","Tests, Selenium, Pytest, Python, Jira",https://exemple.test/offres/e008

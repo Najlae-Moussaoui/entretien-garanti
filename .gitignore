@@ -3,5 +3,11 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.pytest_cache/
+*.db
+
+# CV déposés par les utilisateurs (données personnelles !)
+backend/uploads/*
+!backend/uploads/.gitkeep
 uploads/*
-!.gitkeep
+!uploads/.gitkeep
