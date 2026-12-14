@@ -112,7 +112,21 @@ docker compose up --build
   PostgreSQL installé localement). Dans Docker, les services se parlent sur 5432.
 
 La base Docker est séparée de la base locale : elle part vide et le conteneur
-`backend` lance `python -m app.seed` à son démarrage.
+`backend` lance `python -m app.seed` à son démarrage. Le seed est idempotent :
+un second démarrage met les offres à jour au lieu de les dupliquer.
+
+Les données survivent à `docker compose down` grâce à deux volumes nommés :
+`pgdata` (base) et `cvuploads` (CV déposés). Pour repartir de zéro :
+
+```bash
+docker compose down -v
+```
+
+Arrêter la pile sans perdre les données :
+
+```bash
+docker compose down
+```
 
 ## Tests
 
@@ -177,9 +191,6 @@ Après un `git pull` qui modifie les modèles, relancer `python -m app.seed --re
 
 - Pas de système de migration (Alembic) : `--reset` en développement.
 - Offres de démonstration : la collecte réelle est à faire.
-- `docker-compose.yml` : syntaxe validée, mais la pile complète n'a pas encore
-  été lancée (Docker Desktop n'était pas démarré). Le frontend a été testé
-  directement contre l'API locale.
 - Envoi réel d'e-mails et détection des réponses non implémentés.
 - Le frontend affiche le profil structuré en JSON brut (expériences, formations,
   préférences) : un formulaire dédié reste à faire.
