@@ -100,11 +100,24 @@ Pages : Tableau de bord, Offres, Mes candidatures, Mes CV, Mon profil, Mon compt
 
 ## Docker
 
+### Démonstration en un clic (Windows)
+
+Double-cliquer sur **`demo.bat`** à la racine du projet. Le script démarre
+Docker Desktop s'il est arrêté, construit et lance la pile, attend que les trois
+services soient réellement prêts, puis ouvre l'interface dans le navigateur.
+Environ 30 secondes quand les images sont déjà construites.
+
+**`stop.bat`** arrête la pile en conservant les données.
+
+### En ligne de commande
+
 Tout lancer (base, API, frontend) en une commande :
 
 ```bash
-docker compose up --build
+docker compose up --build -d --wait
 ```
+
+`--wait` rend la main seulement quand les trois services sont sains.
 
 - Frontend : http://localhost:8501
 - API : http://localhost:8000/docs
