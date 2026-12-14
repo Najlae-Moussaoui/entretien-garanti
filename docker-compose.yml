@@ -6,7 +6,9 @@ services:
       POSTGRES_PASSWORD: ${DB_PASSWORD}
       POSTGRES_DB: ${DB_NAME}
     ports:
-      - "5432:5432"
+      # 5433 sur la machine : le port 5432 est déjà pris par le PostgreSQL
+      # installé localement. Dans Docker, les services se parlent sur 5432.
+      - "5433:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
@@ -21,6 +23,7 @@ services:
     env_file: .env
     environment:
       DB_HOST: db        # dans Docker, l'hôte est le nom du service
+      DB_PORT: 5432      # port interne, indépendant du port publié sur la machine
     depends_on:
       db:
         condition: service_healthy
@@ -28,6 +31,22 @@ services:
       - "8000:8000"
     volumes:
       - cvuploads:/app/uploads
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\""]
+      interval: 5s
+      retries: 20
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      API_URL: http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8501:8501"
 
 volumes:
   pgdata:

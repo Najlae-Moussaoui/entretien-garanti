@@ -1,0 +1,5 @@
+# Configuration Streamlit (lancement local depuis la racine du projet).
+# Dans Docker, la même limite est passée en option dans frontend/Dockerfile.
+[server]
+# L'API refuse les CV de plus de 5 Mo : on bloque donc côté navigateur.
+maxUploadSize = 5
